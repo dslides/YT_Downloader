@@ -1,0 +1,12 @@
+build/
+dist/
+node_modules/
+installation.json
+host/config.json
+*.log
+*.part
+*.mp4
+*.mp3
+*.reg
+runtime/
+tools/*.exe

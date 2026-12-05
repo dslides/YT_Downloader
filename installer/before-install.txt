@@ -1,0 +1,11 @@
+YT Downloader - Windows beta
+
+This installer sets up a private Node.js runtime and the local Chrome helper for your current Windows account. You do not need to install Node.js or Python yourself.
+
+It downloads yt-dlp and FFmpeg from their official projects and checks their SHA256 hashes before running them. The first install requires internet access and downloads about 225 MB of media tools.
+
+Chrome still requires one manual step: Developer mode > Load unpacked. Setup opens a guide showing the exact folder to choose. This is not a Chrome Web Store listing and setup does not change Chrome policies or disable security protections.
+
+Downloads are saved under your own Videos folder unless you change the save folder. Uninstalling the helper keeps your downloaded videos. Remove its extension separately in Chrome.
+
+Download and reuse only media you own or are authorized to use. This tool does not determine whether a finished edit qualifies as fair use.

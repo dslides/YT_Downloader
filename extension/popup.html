@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YT Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><div class="mark" aria-hidden="true">YT</div><div><p class="eyebrow">LOCAL MEDIA TOOLS</p><h1>YT Downloader</h1></div><span id="connection" class="connection">Connecting</span></header>
+  <main>
+    <div class="video-card"><p class="eyebrow">CURRENT VIDEO</p><h2 id="videoTitle">Open a YouTube video</h2><p id="videoHint" class="muted">Watch pages, Shorts, and youtu.be links work.</p></div>
+    <label for="url">Video link</label>
+    <input id="url" type="url" placeholder="https://www.youtube.com/watch?v=…" spellcheck="false">
+    <div class="row"><div><label for="quality">Download as</label><select id="quality"><option value="1080">MP4 · up to 1080p</option><option value="720">MP4 · up to 720p</option><option value="2160">MP4 · up to 4K</option><option value="audio">MP3 · audio only</option></select></div><button id="useTab" class="secondary small" type="button">Use this tab</button></div>
+    <label for="outputDirectory">Save folder</label>
+    <input id="outputDirectory" type="text" placeholder="Your Videos\\YT Downloader folder" spellcheck="false">
+    <button id="download" class="primary" type="button" disabled>Download for editing <span>↓</span></button>
+    <section class="status" aria-live="polite"><div class="status-heading"><strong id="statusLabel">Getting ready</strong><span id="percent"></span></div><progress id="progress" max="100" value="0"></progress><p id="message">Checking the local helper…</p><p id="file" class="file"></p><p id="error" class="error" hidden></p></section>
+    <div class="actions"><button id="openFolder" class="secondary" type="button">Open save folder</button><button id="cancel" class="text-button" type="button" hidden>Cancel download</button></div>
+    <details><summary>First-time setup</summary><p>Run the <b>YT Downloader Windows installer</b>, then follow its Chrome guide. No separate Node.js install, account, or API key is needed.</p></details>
+  </main>
+  <footer>Download only content you own or are allowed to reuse.</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YT Downloader",
+  "version": "0.2.0",
+  "description": "Send a YouTube video to your local editing folder using yt-dlp.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Download clip for CapCut"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvCUG4tzw729DiXe0Fo+o2hHiIHj0BlpKO0JBtQTHqXguR9RgjIeFfLSBLEIlG2xwlvL8fL1hNXisH6aNoFt3ojAFVe48EFVLKjE6wKIOzFv59/cOOOQGiQLKTWXpk3vFobKk780RHcvz6Lf+tV3+pFbo0eYInk4LuFtt0+eAgh/Yow2Js8pJXInbJQeR7C3fC0VgkjN6jXYNj4uYNDrDYhMXcT8JZGkQUt5UHcNIqH/q4/yK/z2I83XbWlItZokvp++rcwwToZERJKnqHL9MVwAIjDDk84+J+0aJkihwQA7wBeqUG51n7Bdh80n5BR908Gbv4kl4H86OPgXSSpAiOQIDAQAB"
+}
